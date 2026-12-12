@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A beginner-friendly CI/CD demo website deployed with GitHub Actions and GitHub Pages.">
+  <title>CI/CD Automation Project</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="CI/CD Lab home"><span class="brand-mark">⚙</span> CI/CD Lab</a>
+    <nav aria-label="Main navigation">
+      <a href="#pipeline">Pipeline</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">DEVOPS • AUTOMATION • DELIVERY</p>
+      <h1>From code commit<br><span>to live website.</span></h1>
+      <p class="hero-copy">A hands-on demonstration of Continuous Integration and Continuous Deployment using GitHub Actions and GitHub Pages.</p>
+      <a class="primary-button" href="#pipeline">Explore the pipeline <span aria-hidden="true">→</span></a>
+      <div class="hero-orbit orbit-one"></div>
+      <div class="hero-orbit orbit-two"></div>
+    </section>
+
+    <section class="section" id="pipeline">
+      <div class="section-heading">
+        <p class="eyebrow">HOW IT WORKS</p>
+        <h2>One push. An automated pipeline.</h2>
+        <p>Every update to the <code>main</code> branch starts the workflow.</p>
+      </div>
+      <div class="pipeline-grid">
+        <article class="pipeline-card"><span class="step-number">01</span><div class="step-icon">⌨</div><h3>Push code</h3><p>Commit your changes and push them to GitHub.</p><span class="tag">Git + GitHub</span></article>
+        <article class="pipeline-card"><span class="step-number">02</span><div class="step-icon">✓</div><h3>Run tests</h3><p>GitHub Actions runs automated Python tests.</p><span class="tag">Continuous Integration</span></article>
+        <article class="pipeline-card"><span class="step-number">03</span><div class="step-icon">▣</div><h3>Deploy site</h3><p>If tests pass on main, the site is published.</p><span class="tag">Continuous Deployment</span></article>
+      </div>
+    </section>
+
+    <section class="status-panel" id="about">
+      <div><p class="eyebrow">YOUR LEARNING PROJECT</p><h2>Build. Test. Deploy. Repeat.</h2><p>This static website is hosted by GitHub Pages. Its workflow is defined in <code>.github/workflows/ci-cd.yml</code>.</p></div>
+      <div class="status-indicator"><span class="pulse"></span><span>Ready for deployment</span></div>
+    </section>
+  </main>
+
+  <footer><span>CI/CD Automation Project</span><span>Made for learning DevOps</span></footer>
+</body>
+</html>
